@@ -31,7 +31,7 @@ dependencies = [
 
 [project.urls]
 Repository = "https://github.com/ethanriverpage/weaver"
-Documentation = "https://github.com/ethanriverpage/weaver/blob/main/docs/Home.md"
+Documentation = "https://github.com/ethanriverpage/weaver/wiki"
 Issues = "https://github.com/ethanriverpage/weaver/issues"
 
 [dependency-groups]
