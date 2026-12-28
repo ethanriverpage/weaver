@@ -25,6 +25,8 @@ def test_links_between_pages_resolve():
             if re.match(r"[a-z]+:", target):
                 continue
             name, _, anchor = target.partition("#")
+            if wiki := re.fullmatch(r"\.\./\.\./wiki(?:/([\w-]+))?", name):  # the README links to the wiki, a copy of docs/
+                name = f"docs/{wiki[1] or 'Home'}.md"
             linked = (page.parent / name).resolve() if name else page
             if linked.is_relative_to(ROOT) and linked.relative_to(ROOT).as_posix() in tracked and (not anchor or anchor in anchors(linked)):
                 continue

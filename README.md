@@ -8,10 +8,10 @@
 [![CI](https://github.com/ethanriverpage/weaver/actions/workflows/ci.yml/badge.svg)](https://github.com/ethanriverpage/weaver/actions/workflows/ci.yml)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![Linting: Ruff](https://img.shields.io/badge/linting-ruff-261230.svg)](https://github.com/astral-sh/ruff)
-[![Self-hosted: Docker](https://img.shields.io/badge/self--hosted-docker-2496ED.svg)](docs/Deployment.md)
+[![Self-hosted: Docker](https://img.shields.io/badge/self--hosted-docker-2496ED.svg)](../../wiki/Deployment)
 [![GitHub Issues](https://img.shields.io/github/issues/ethanriverpage/weaver)](https://github.com/ethanriverpage/weaver/issues)
 
-[Features](#key-features) • [Quick Start](#quick-start) • [Documentation](docs/Home.md) • [Sources](#supported-sources-and-devices) • [Contributing](CONTRIBUTING.md)
+[Features](#key-features) • [Quick Start](#quick-start) • [Documentation](../../wiki) • [Sources](#supported-sources-and-devices) • [Contributing](CONTRIBUTING.md)
 
 </div>
 
@@ -122,7 +122,7 @@ It also remembers what an address book can't: when you last talked, what about, 
 > [!IMPORTANT]
 > **Read the Documentation**
 >
-> Weaver makes specific decisions about merging, deleting and conflicts. Read [Common Gotchas](docs/Common-Gotchas.md) before you connect real accounts.
+> Weaver makes specific decisions about merging, deleting and conflicts. Read [Common Gotchas](../../wiki/Common-Gotchas) before you connect real accounts.
 
 ---
 
@@ -130,14 +130,14 @@ It also remembers what an address book can't: when you last talked, what about, 
 
 | Platform | How | Direction | Guide |
 |----------|-----|-----------|-------|
-| **Apple** | iCloud Contacts | Two-way | [iCloud Sync](docs/iCloud-Sync.md) |
-| **Microsoft** | Outlook and Exchange mailboxes | Two-way | [Microsoft Sync](docs/Microsoft-Sync.md) |
-| | Outlook calendars, as interactions | Import | [Calendars](docs/Calendars.md) |
-| **Google** | Google Contacts | Two-way | [Google Sync](docs/Google-Sync.md) |
-| **CardDAV servers** | Nextcloud, Fastmail, Radicale, Baïkal and others | Two-way | [CardDAV Servers](docs/CardDAV-Servers.md) |
-| **Devices** | iPhone, iPad, Mac, DAVx5, Thunderbird | Two-way, read-only by default | [CardDAV Devices](docs/CardDAV-Devices.md) |
-| **Files** | vCard 2.1–4.0 and Google CSV | Import and export | [Importing and Exporting](docs/Importing-and-Exporting.md) |
-| **Calendars** | Any ICS address, as interactions | Import | [Calendars](docs/Calendars.md) |
+| **Apple** | iCloud Contacts | Two-way | [iCloud Sync](../../wiki/iCloud-Sync) |
+| **Microsoft** | Outlook and Exchange mailboxes | Two-way | [Microsoft Sync](../../wiki/Microsoft-Sync) |
+| | Outlook calendars, as interactions | Import | [Calendars](../../wiki/Calendars) |
+| **Google** | Google Contacts | Two-way | [Google Sync](../../wiki/Google-Sync) |
+| **CardDAV servers** | Nextcloud, Fastmail, Radicale, Baïkal and others | Two-way | [CardDAV Servers](../../wiki/CardDAV-Servers) |
+| **Devices** | iPhone, iPad, Mac, DAVx5, Thunderbird | Two-way, read-only by default | [CardDAV Devices](../../wiki/CardDAV-Devices) |
+| **Files** | vCard 2.1–4.0 and Google CSV | Import and export | [Importing and Exporting](../../wiki/Importing-and-Exporting) |
+| **Calendars** | Any ICS address, as interactions | Import | [Calendars](../../wiki/Calendars) |
 
 ## Design Philosophy
 
@@ -150,7 +150,7 @@ It also remembers what an address book can't: when you last talked, what about, 
 - **Private Notes Stay Private**: Interactions, journal entries and reminders never leave Weaver for another address book
 
 > [!NOTE]
-> For the reasoning behind these, see [Design Decisions](docs/Design-Decisions.md).
+> For the reasoning behind these, see [Design Decisions](../../wiki/Design-Decisions).
 
 ## Quick Start
 
@@ -163,10 +163,10 @@ cp .env.example .env          # set the two passwords, WEAVER_SECRET_KEY and WEA
 docker compose up -d --build  # Postgres, Weaver and nightly backups
 ```
 
-Put it behind your reverse proxy ([examples](docs/Deployment.md#2-reverse-proxy)) and sign in at `https://<host>/console`. The Overview page walks you through connecting a source, turning on its sync and adding your phone.
+Put it behind your reverse proxy ([examples](../../wiki/Deployment#2-reverse-proxy)) and sign in at `https://<host>/console`. The Overview page walks you through connecting a source, turning on its sync and adding your phone.
 
 > [!TIP]
-> To try it on your own machine first, set `WEAVER_BASE_URL=http://localhost:8000` and open `http://localhost:8000/console`. See the [Getting Started Guide](docs/Getting-Started.md) for details.
+> To try it on your own machine first, set `WEAVER_BASE_URL=http://localhost:8000` and open `http://localhost:8000/console`. See the [Getting Started Guide](../../wiki/Getting-Started) for details.
 
 ## Documentation
 
@@ -175,9 +175,9 @@ Put it behind your reverse proxy ([examples](docs/Deployment.md#2-reverse-proxy)
 
 <br>
 
-- **[Getting Started](docs/Getting-Started.md)** - Installation and first steps
-- **[Common Gotchas](docs/Common-Gotchas.md)** - Behaviors to know before connecting real accounts
-- **[Deployment](docs/Deployment.md)** - Reverse proxy, backups, upgrades and monitoring
+- **[Getting Started](../../wiki/Getting-Started)** - Installation and first steps
+- **[Common Gotchas](../../wiki/Common-Gotchas)** - Behaviors to know before connecting real accounts
+- **[Deployment](../../wiki/Deployment)** - Reverse proxy, backups, upgrades and monitoring
 
 </details>
 
@@ -186,12 +186,12 @@ Put it behind your reverse proxy ([examples](docs/Deployment.md#2-reverse-proxy)
 
 <br>
 
-- **[iCloud Sync](docs/iCloud-Sync.md)** - iCloud contacts
-- **[Microsoft Sync](docs/Microsoft-Sync.md)** - Outlook and Exchange mailboxes
-- **[Google Sync](docs/Google-Sync.md)** - Google Contacts
-- **[CardDAV Servers](docs/CardDAV-Servers.md)** - Nextcloud, Fastmail, Radicale and others
-- **[CardDAV Devices](docs/CardDAV-Devices.md)** - Phones, computers and mail apps
-- **[Importing and Exporting](docs/Importing-and-Exporting.md)** - Files and the full export
+- **[iCloud Sync](../../wiki/iCloud-Sync)** - iCloud contacts
+- **[Microsoft Sync](../../wiki/Microsoft-Sync)** - Outlook and Exchange mailboxes
+- **[Google Sync](../../wiki/Google-Sync)** - Google Contacts
+- **[CardDAV Servers](../../wiki/CardDAV-Servers)** - Nextcloud, Fastmail, Radicale and others
+- **[CardDAV Devices](../../wiki/CardDAV-Devices)** - Phones, computers and mail apps
+- **[Importing and Exporting](../../wiki/Importing-and-Exporting)** - Files and the full export
 
 </details>
 
@@ -200,13 +200,13 @@ Put it behind your reverse proxy ([examples](docs/Deployment.md#2-reverse-proxy)
 
 <br>
 
-- **[The Console](docs/Console.md)** - What each screen does
-- **[Contacts](docs/Contacts.md)** - Editing, history, profile fields and the archive
-- **[Merging and Reviews](docs/Merging-and-Reviews.md)** - Duplicates, conflicts and undo
-- **[Relationships](docs/Relationships.md)** - Linked relationships and the network graph
-- **[Interactions and the Journal](docs/Interactions-and-Journal.md)** - Calls, meetings and notes
-- **[Reminders](docs/Reminders.md)** - Reminders, keep in touch and notifications
-- **[Calendars and Dates](docs/Calendars.md)** - Meetings, birthdays and calendar feeds
+- **[The Console](../../wiki/Console)** - What each screen does
+- **[Contacts](../../wiki/Contacts)** - Editing, history, profile fields and the archive
+- **[Merging and Reviews](../../wiki/Merging-and-Reviews)** - Duplicates, conflicts and undo
+- **[Relationships](../../wiki/Relationships)** - Linked relationships and the network graph
+- **[Interactions and the Journal](../../wiki/Interactions-and-Journal)** - Calls, meetings and notes
+- **[Reminders](../../wiki/Reminders)** - Reminders, keep in touch and notifications
+- **[Calendars and Dates](../../wiki/Calendars)** - Meetings, birthdays and calendar feeds
 
 </details>
 
@@ -215,11 +215,11 @@ Put it behind your reverse proxy ([examples](docs/Deployment.md#2-reverse-proxy)
 
 <br>
 
-- **[Agent API](docs/Agent-API.md)** - The API for assistants and scripts
-- **[Webhooks](docs/Webhooks.md)** - Events for your own services
-- **[Configuration](docs/Configuration.md)** - Every environment variable
-- **[Access and Security](docs/Access-and-Security.md)** - Passwords, tokens and lockouts
-- **[Single Sign-On](docs/Single-Sign-On.md)** - OIDC providers
+- **[Agent API](../../wiki/Agent-API)** - The API for assistants and scripts
+- **[Webhooks](../../wiki/Webhooks)** - Events for your own services
+- **[Configuration](../../wiki/Configuration)** - Every environment variable
+- **[Access and Security](../../wiki/Access-and-Security)** - Passwords, tokens and lockouts
+- **[Single Sign-On](../../wiki/Single-Sign-On)** - OIDC providers
 
 </details>
 
@@ -228,10 +228,10 @@ Put it behind your reverse proxy ([examples](docs/Deployment.md#2-reverse-proxy)
 
 <br>
 
-- **[FAQ](docs/FAQ.md)** - Frequently asked questions
-- **[Design Decisions](docs/Design-Decisions.md)** - Why Weaver works the way it does
-- **[Architecture](docs/Architecture.md)** - How it's built
-- **[Contact Formats](docs/Contact-Formats.md)** - Apple, Google and Exchange formats
+- **[FAQ](../../wiki/FAQ)** - Frequently asked questions
+- **[Design Decisions](../../wiki/Design-Decisions)** - Why Weaver works the way it does
+- **[Architecture](../../wiki/Architecture)** - How it's built
+- **[Contact Formats](../../wiki/Contact-Formats)** - Apple, Google and Exchange formats
 
 </details>
 
@@ -245,12 +245,12 @@ Put it behind your reverse proxy ([examples](docs/Deployment.md#2-reverse-proxy)
 | Issue | Solution |
 |-------|----------|
 | Weaver stops with `Refusing to start` | The message names the setting to fix in `.env`, usually a short password or key |
-| The iPhone says "Unable to verify account" | Check HTTPS and that your proxy passes `/.well-known/carddav` ([details](docs/CardDAV-Devices.md#troubleshooting)) |
+| The iPhone says "Unable to verify account" | Check HTTPS and that your proxy passes `/.well-known/carddav` ([details](../../wiki/CardDAV-Devices#troubleshooting)) |
 | Contacts show twice on the phone | Turn Contacts on for iCloud or for Weaver, not both |
-| Google disconnects every week | Publish your OAuth app ([details](docs/Google-Sync.md)) |
+| Google disconnects every week | Publish your OAuth app ([details](../../wiki/Google-Sync)) |
 | A connection paused itself | It would have changed too much at once; open its review to allow it |
 
-For more help, see the **[Getting Started Guide](docs/Getting-Started.md#troubleshooting)**.
+For more help, see the **[Getting Started Guide](../../wiki/Getting-Started#troubleshooting)**.
 
 </details>
 
