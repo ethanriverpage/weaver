@@ -34,6 +34,11 @@ def test_links_between_pages_resolve():
     assert broken == []
 
 
+def test_screenshots_exist():
+    used = set(re.findall(r'(?:src|srcset)="(docs/images/[^"]+)"', (ROOT / "README.md").read_text()))
+    assert used and used == {p.relative_to(ROOT).as_posix() for p in (DOCS / "images").iterdir()}
+
+
 def test_every_page_is_in_the_sidebar_and_home():
     names = {p.name for p in DOCS.glob("*.md")} - {"README.md", "_Sidebar.md", "Home.md"}
     for index in ("_Sidebar.md", "Home.md"):

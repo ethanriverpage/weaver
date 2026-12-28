@@ -39,6 +39,8 @@ WEAVER_GRAPH_TRANSPORT=fake uv run python scripts/seed_demo.py
 
 This **wipes the local database** and fills it with invented people that exercise every screen. `WEAVER_GRAPH_TRANSPORT=fake` and `WEAVER_GOOGLE_TRANSPORT=fake` replace Microsoft and Google with in-memory accounts, so you don't need an app registration.
 
+To retake the README's screenshots after a console change, build the console and run `uv run python scripts/screenshots.py`. It uses its own temporary database.
+
 ## Project Structure
 
 ```text
