@@ -1,0 +1,924 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T21:45:35+00:00",
+  "title": "Design System: Weaver",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "#0c0c0c",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#141414",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "panel-strong": {
+        "role": "neutral",
+        "displayName": "Raised Panel",
+        "canonical": "#191919",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field",
+        "canonical": "#101010",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "inset": {
+        "role": "neutral",
+        "displayName": "Inset",
+        "canonical": "#0e0e0e",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#f5f5f5",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Quiet Ink",
+        "canonical": "#b8b4ad",
+        "tonalRamp": [
+          "oklch(15.0% 0.011 82)",
+          "oklch(26.4% 0.011 82)",
+          "oklch(37.9% 0.011 82)",
+          "oklch(49.3% 0.011 82)",
+          "oklch(60.7% 0.011 82)",
+          "oklch(72.1% 0.011 82)",
+          "oklch(83.6% 0.011 82)",
+          "oklch(95.0% 0.011 82)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#2b2b2b",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "#555",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "field-line": {
+        "role": "neutral",
+        "displayName": "Field Edge",
+        "canonical": "#6c6a66",
+        "tonalRamp": [
+          "oklch(15.0% 0.007 85)",
+          "oklch(26.4% 0.007 85)",
+          "oklch(37.9% 0.007 85)",
+          "oklch(49.3% 0.007 85)",
+          "oklch(60.7% 0.007 85)",
+          "oklch(72.1% 0.007 85)",
+          "oklch(83.6% 0.007 85)",
+          "oklch(95.0% 0.007 85)"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Thread Red",
+        "canonical": "#f19094",
+        "tonalRamp": [
+          "oklch(15.0% 0.118 18)",
+          "oklch(26.4% 0.118 18)",
+          "oklch(37.9% 0.118 18)",
+          "oklch(49.3% 0.118 18)",
+          "oklch(60.7% 0.118 18)",
+          "oklch(72.1% 0.118 18)",
+          "oklch(83.6% 0.118 18)",
+          "oklch(95.0% 0.118 18)"
+        ]
+      },
+      "green": {
+        "role": "tertiary",
+        "displayName": "Thread Green",
+        "canonical": "#81be94",
+        "tonalRamp": [
+          "oklch(15.0% 0.087 154)",
+          "oklch(26.4% 0.087 154)",
+          "oklch(37.9% 0.087 154)",
+          "oklch(49.3% 0.087 154)",
+          "oklch(60.7% 0.087 154)",
+          "oklch(72.1% 0.087 154)",
+          "oklch(83.6% 0.087 154)",
+          "oklch(95.0% 0.087 154)"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Thread Blue",
+        "canonical": "#73c3f3",
+        "tonalRamp": [
+          "oklch(15.0% 0.104 237)",
+          "oklch(26.4% 0.104 237)",
+          "oklch(37.9% 0.104 237)",
+          "oklch(49.3% 0.104 237)",
+          "oklch(60.7% 0.104 237)",
+          "oklch(72.1% 0.104 237)",
+          "oklch(83.6% 0.104 237)",
+          "oklch(95.0% 0.104 237)"
+        ]
+      },
+      "yellow": {
+        "role": "tertiary",
+        "displayName": "Notice Straw",
+        "canonical": "#f2df9c",
+        "tonalRamp": [
+          "oklch(15.0% 0.088 94)",
+          "oklch(26.4% 0.088 94)",
+          "oklch(37.9% 0.088 94)",
+          "oklch(49.3% 0.088 94)",
+          "oklch(60.7% 0.088 94)",
+          "oklch(72.1% 0.088 94)",
+          "oklch(83.6% 0.088 94)",
+          "oklch(95.0% 0.088 94)"
+        ]
+      },
+      "on-accent": {
+        "role": "neutral",
+        "displayName": "On Accent",
+        "canonical": "#111",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "primary-hover": {
+        "role": "neutral",
+        "displayName": "Primary Hover",
+        "canonical": "#ddd",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "source-apple": {
+        "role": "source",
+        "displayName": "Apple source",
+        "canonical": "#cfd3da",
+        "tonalRamp": [
+          "oklch(15.0% 0.011 262)",
+          "oklch(26.4% 0.011 262)",
+          "oklch(37.9% 0.011 262)",
+          "oklch(49.3% 0.011 262)",
+          "oklch(60.7% 0.011 262)",
+          "oklch(72.1% 0.011 262)",
+          "oklch(83.6% 0.011 262)",
+          "oklch(95.0% 0.011 262)"
+        ]
+      },
+      "source-google": {
+        "role": "source",
+        "displayName": "Google source",
+        "canonical": "#f4a261",
+        "tonalRamp": [
+          "oklch(15.0% 0.127 58)",
+          "oklch(26.4% 0.127 58)",
+          "oklch(37.9% 0.127 58)",
+          "oklch(49.3% 0.127 58)",
+          "oklch(60.7% 0.127 58)",
+          "oklch(72.1% 0.127 58)",
+          "oklch(83.6% 0.127 58)",
+          "oklch(95.0% 0.127 58)"
+        ]
+      },
+      "source-microsoft": {
+        "role": "source",
+        "displayName": "Microsoft source",
+        "canonical": "#73c3f3",
+        "tonalRamp": [
+          "oklch(15.0% 0.104 237)",
+          "oklch(26.4% 0.104 237)",
+          "oklch(37.9% 0.104 237)",
+          "oklch(49.3% 0.104 237)",
+          "oklch(60.7% 0.104 237)",
+          "oklch(72.1% 0.104 237)",
+          "oklch(83.6% 0.104 237)",
+          "oklch(95.0% 0.104 237)"
+        ]
+      },
+      "source-weaver": {
+        "role": "source",
+        "displayName": "Weaver source",
+        "canonical": "#bba7f7",
+        "tonalRamp": [
+          "oklch(15.0% 0.114 295)",
+          "oklch(26.4% 0.114 295)",
+          "oklch(37.9% 0.114 295)",
+          "oklch(49.3% 0.114 295)",
+          "oklch(60.7% 0.114 295)",
+          "oklch(72.1% 0.114 295)",
+          "oklch(83.6% 0.114 295)",
+          "oklch(95.0% 0.114 295)"
+        ]
+      },
+      "source-agent": {
+        "role": "source",
+        "displayName": "Agent source",
+        "canonical": "#f29ad2",
+        "tonalRamp": [
+          "oklch(15.0% 0.126 342)",
+          "oklch(26.4% 0.126 342)",
+          "oklch(37.9% 0.126 342)",
+          "oklch(49.3% 0.126 342)",
+          "oklch(60.7% 0.126 342)",
+          "oklch(72.1% 0.126 342)",
+          "oklch(83.6% 0.126 342)",
+          "oklch(95.0% 0.126 342)"
+        ]
+      },
+      "source-device": {
+        "role": "source",
+        "displayName": "Device source",
+        "canonical": "#5fd3c2",
+        "tonalRamp": [
+          "oklch(15.0% 0.108 182)",
+          "oklch(26.4% 0.108 182)",
+          "oklch(37.9% 0.108 182)",
+          "oklch(49.3% 0.108 182)",
+          "oklch(60.7% 0.108 182)",
+          "oklch(72.1% 0.108 182)",
+          "oklch(83.6% 0.108 182)",
+          "oklch(95.0% 0.108 182)"
+        ]
+      },
+      "source-calendar": {
+        "role": "source",
+        "displayName": "Calendar source",
+        "canonical": "#c9d66b",
+        "tonalRamp": [
+          "oklch(15.0% 0.133 115)",
+          "oklch(26.4% 0.133 115)",
+          "oklch(37.9% 0.133 115)",
+          "oklch(49.3% 0.133 115)",
+          "oklch(60.7% 0.133 115)",
+          "oklch(72.1% 0.133 115)",
+          "oklch(83.6% 0.133 115)",
+          "oklch(95.0% 0.133 115)"
+        ]
+      },
+      "light-bg": {
+        "role": "neutral",
+        "displayName": "Ground (light)",
+        "canonical": "#f4f3ef",
+        "tonalRamp": [
+          "oklch(15.0% 0.005 95)",
+          "oklch(26.4% 0.005 95)",
+          "oklch(37.9% 0.005 95)",
+          "oklch(49.3% 0.005 95)",
+          "oklch(60.7% 0.005 95)",
+          "oklch(72.1% 0.005 95)",
+          "oklch(83.6% 0.005 95)",
+          "oklch(95.0% 0.005 95)"
+        ]
+      },
+      "light-panel": {
+        "role": "neutral",
+        "displayName": "Panel (light)",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "light-panel-strong": {
+        "role": "neutral",
+        "displayName": "Raised Panel (light)",
+        "canonical": "#efede8",
+        "tonalRamp": [
+          "oklch(15.0% 0.007 89)",
+          "oklch(26.4% 0.007 89)",
+          "oklch(37.9% 0.007 89)",
+          "oklch(49.3% 0.007 89)",
+          "oklch(60.7% 0.007 89)",
+          "oklch(72.1% 0.007 89)",
+          "oklch(83.6% 0.007 89)",
+          "oklch(95.0% 0.007 89)"
+        ]
+      },
+      "light-field": {
+        "role": "neutral",
+        "displayName": "Field (light)",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "light-inset": {
+        "role": "neutral",
+        "displayName": "Inset (light)",
+        "canonical": "#f7f6f3",
+        "tonalRamp": [
+          "oklch(15.0% 0.004 91)",
+          "oklch(26.4% 0.004 91)",
+          "oklch(37.9% 0.004 91)",
+          "oklch(49.3% 0.004 91)",
+          "oklch(60.7% 0.004 91)",
+          "oklch(72.1% 0.004 91)",
+          "oklch(83.6% 0.004 91)",
+          "oklch(95.0% 0.004 91)"
+        ]
+      },
+      "light-text": {
+        "role": "neutral",
+        "displayName": "Ink (light)",
+        "canonical": "#161616",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "light-muted": {
+        "role": "neutral",
+        "displayName": "Quiet Ink (light)",
+        "canonical": "#57534d",
+        "tonalRamp": [
+          "oklch(15.0% 0.011 78)",
+          "oklch(26.4% 0.011 78)",
+          "oklch(37.9% 0.011 78)",
+          "oklch(49.3% 0.011 78)",
+          "oklch(60.7% 0.011 78)",
+          "oklch(72.1% 0.011 78)",
+          "oklch(83.6% 0.011 78)",
+          "oklch(95.0% 0.011 78)"
+        ]
+      },
+      "light-line": {
+        "role": "neutral",
+        "displayName": "Hairline (light)",
+        "canonical": "#d6d3cc",
+        "tonalRamp": [
+          "oklch(15.0% 0.010 87)",
+          "oklch(26.4% 0.010 87)",
+          "oklch(37.9% 0.010 87)",
+          "oklch(49.3% 0.010 87)",
+          "oklch(60.7% 0.010 87)",
+          "oklch(72.1% 0.010 87)",
+          "oklch(83.6% 0.010 87)",
+          "oklch(95.0% 0.010 87)"
+        ]
+      },
+      "light-line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline (light)",
+        "canonical": "#8f8a82",
+        "tonalRamp": [
+          "oklch(15.0% 0.013 80)",
+          "oklch(26.4% 0.013 80)",
+          "oklch(37.9% 0.013 80)",
+          "oklch(49.3% 0.013 80)",
+          "oklch(60.7% 0.013 80)",
+          "oklch(72.1% 0.013 80)",
+          "oklch(83.6% 0.013 80)",
+          "oklch(95.0% 0.013 80)"
+        ]
+      },
+      "light-field-line": {
+        "role": "neutral",
+        "displayName": "Field Edge (light)",
+        "canonical": "#87827a",
+        "tonalRamp": [
+          "oklch(15.0% 0.013 80)",
+          "oklch(26.4% 0.013 80)",
+          "oklch(37.9% 0.013 80)",
+          "oklch(49.3% 0.013 80)",
+          "oklch(60.7% 0.013 80)",
+          "oklch(72.1% 0.013 80)",
+          "oklch(83.6% 0.013 80)",
+          "oklch(95.0% 0.013 80)"
+        ]
+      },
+      "light-red": {
+        "role": "secondary",
+        "displayName": "Thread Red (light)",
+        "canonical": "#b3261e",
+        "tonalRamp": [
+          "oklch(15.0% 0.178 29)",
+          "oklch(26.4% 0.178 29)",
+          "oklch(37.9% 0.178 29)",
+          "oklch(49.3% 0.178 29)",
+          "oklch(60.7% 0.178 29)",
+          "oklch(72.1% 0.178 29)",
+          "oklch(83.6% 0.178 29)",
+          "oklch(95.0% 0.178 29)"
+        ]
+      },
+      "light-green": {
+        "role": "tertiary",
+        "displayName": "Thread Green (light)",
+        "canonical": "#1d6a39",
+        "tonalRamp": [
+          "oklch(15.0% 0.108 151)",
+          "oklch(26.4% 0.108 151)",
+          "oklch(37.9% 0.108 151)",
+          "oklch(49.3% 0.108 151)",
+          "oklch(60.7% 0.108 151)",
+          "oklch(72.1% 0.108 151)",
+          "oklch(83.6% 0.108 151)",
+          "oklch(95.0% 0.108 151)"
+        ]
+      },
+      "light-blue": {
+        "role": "primary",
+        "displayName": "Thread Blue (light)",
+        "canonical": "#0a5a8c",
+        "tonalRamp": [
+          "oklch(15.0% 0.107 244)",
+          "oklch(26.4% 0.107 244)",
+          "oklch(37.9% 0.107 244)",
+          "oklch(49.3% 0.107 244)",
+          "oklch(60.7% 0.107 244)",
+          "oklch(72.1% 0.107 244)",
+          "oklch(83.6% 0.107 244)",
+          "oklch(95.0% 0.107 244)"
+        ]
+      },
+      "light-yellow": {
+        "role": "tertiary",
+        "displayName": "Notice Straw (light)",
+        "canonical": "#765600",
+        "tonalRamp": [
+          "oklch(15.0% 0.097 83)",
+          "oklch(26.4% 0.097 83)",
+          "oklch(37.9% 0.097 83)",
+          "oklch(49.3% 0.097 83)",
+          "oklch(60.7% 0.097 83)",
+          "oklch(72.1% 0.097 83)",
+          "oklch(83.6% 0.097 83)",
+          "oklch(95.0% 0.097 83)"
+        ]
+      },
+      "light-on-accent": {
+        "role": "neutral",
+        "displayName": "On Accent (light)",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "light-primary-hover": {
+        "role": "neutral",
+        "displayName": "Primary Hover (light)",
+        "canonical": "#333",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 90)",
+          "oklch(26.4% 0.000 90)",
+          "oklch(37.9% 0.000 90)",
+          "oklch(49.3% 0.000 90)",
+          "oklch(60.7% 0.000 90)",
+          "oklch(72.1% 0.000 90)",
+          "oklch(83.6% 0.000 90)",
+          "oklch(95.0% 0.000 90)"
+        ]
+      },
+      "light-source-apple": {
+        "role": "source",
+        "displayName": "Apple source (light)",
+        "canonical": "#4d525b",
+        "tonalRamp": [
+          "oklch(15.0% 0.016 262)",
+          "oklch(26.4% 0.016 262)",
+          "oklch(37.9% 0.016 262)",
+          "oklch(49.3% 0.016 262)",
+          "oklch(60.7% 0.016 262)",
+          "oklch(72.1% 0.016 262)",
+          "oklch(83.6% 0.016 262)",
+          "oklch(95.0% 0.016 262)"
+        ]
+      },
+      "light-source-google": {
+        "role": "source",
+        "displayName": "Google source (light)",
+        "canonical": "#964700",
+        "tonalRamp": [
+          "oklch(15.0% 0.126 52)",
+          "oklch(26.4% 0.126 52)",
+          "oklch(37.9% 0.126 52)",
+          "oklch(49.3% 0.126 52)",
+          "oklch(60.7% 0.126 52)",
+          "oklch(72.1% 0.126 52)",
+          "oklch(83.6% 0.126 52)",
+          "oklch(95.0% 0.126 52)"
+        ]
+      },
+      "light-source-microsoft": {
+        "role": "source",
+        "displayName": "Microsoft source (light)",
+        "canonical": "#0a5a8c",
+        "tonalRamp": [
+          "oklch(15.0% 0.107 244)",
+          "oklch(26.4% 0.107 244)",
+          "oklch(37.9% 0.107 244)",
+          "oklch(49.3% 0.107 244)",
+          "oklch(60.7% 0.107 244)",
+          "oklch(72.1% 0.107 244)",
+          "oklch(83.6% 0.107 244)",
+          "oklch(95.0% 0.107 244)"
+        ]
+      },
+      "light-source-weaver": {
+        "role": "source",
+        "displayName": "Weaver source (light)",
+        "canonical": "#5a3db3",
+        "tonalRamp": [
+          "oklch(15.0% 0.177 289)",
+          "oklch(26.4% 0.177 289)",
+          "oklch(37.9% 0.177 289)",
+          "oklch(49.3% 0.177 289)",
+          "oklch(60.7% 0.177 289)",
+          "oklch(72.1% 0.177 289)",
+          "oklch(83.6% 0.177 289)",
+          "oklch(95.0% 0.177 289)"
+        ]
+      },
+      "light-source-agent": {
+        "role": "source",
+        "displayName": "Agent source (light)",
+        "canonical": "#9c2170",
+        "tonalRamp": [
+          "oklch(15.0% 0.175 347)",
+          "oklch(26.4% 0.175 347)",
+          "oklch(37.9% 0.175 347)",
+          "oklch(49.3% 0.175 347)",
+          "oklch(60.7% 0.175 347)",
+          "oklch(72.1% 0.175 347)",
+          "oklch(83.6% 0.175 347)",
+          "oklch(95.0% 0.175 347)"
+        ]
+      },
+      "light-source-device": {
+        "role": "source",
+        "displayName": "Device source (light)",
+        "canonical": "#0b625b",
+        "tonalRamp": [
+          "oklch(15.0% 0.075 186)",
+          "oklch(26.4% 0.075 186)",
+          "oklch(37.9% 0.075 186)",
+          "oklch(49.3% 0.075 186)",
+          "oklch(60.7% 0.075 186)",
+          "oklch(72.1% 0.075 186)",
+          "oklch(83.6% 0.075 186)",
+          "oklch(95.0% 0.075 186)"
+        ]
+      },
+      "light-source-calendar": {
+        "role": "source",
+        "displayName": "Calendar source (light)",
+        "canonical": "#5a6200",
+        "tonalRamp": [
+          "oklch(15.0% 0.107 115)",
+          "oklch(26.4% 0.107 115)",
+          "oklch(37.9% 0.107 115)",
+          "oklch(49.3% 0.107 115)",
+          "oklch(60.7% 0.107 115)",
+          "oklch(72.1% 0.107 115)",
+          "oklch(83.6% 0.107 115)",
+          "oklch(95.0% 0.107 115)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page titles, one per page."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Counts on Overview and Import."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Names, values, tables, inputs."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "purpose": "Descriptions, hints and secondary lines."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Eyebrows, column headings, field names. Capitals."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-dark",
+        "value": "0 20px 60px rgba(0, 0, 0, 0.35)",
+        "purpose": "Popovers, dialogs, toasts."
+      },
+      {
+        "name": "floating-light",
+        "value": "0 12px 40px rgba(40, 35, 25, 0.12)",
+        "purpose": "The same, in the light theme."
+      }
+    ],
+    "motion": [
+      {
+        "name": "quick",
+        "value": "120ms",
+        "purpose": "Controls easing between states."
+      },
+      {
+        "name": "move",
+        "value": "180ms",
+        "purpose": "What appears: popovers, help, forms opening in place, failures."
+      },
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.22, 1, .36, 1)",
+        "purpose": "Every entrance and every list that shifts."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "narrow",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button-small",
+      "description": "Default small button for panel headers and rows.",
+      "html": "<button class=\"ds-btn\">Add reminder</button>",
+      "css": ".ds-btn { font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; padding: .45rem .75rem; border: 1px solid var(--line); background: transparent; color: var(--text); cursor: pointer; } .ds-btn:hover { border-color: var(--line-strong); } .ds-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action in a group.",
+      "html": "<button class=\"ds-btn-primary\">Mark as shared</button>",
+      "css": ".ds-btn-primary { font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; padding: .45rem .75rem; border: 1px solid var(--line); background: transparent; color: var(--text); cursor: pointer; } .ds-btn-primary { background: var(--text); color: var(--bg); border-color: var(--text); } .ds-btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); } .ds-btn-primary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Destructive action, outlined and never filled.",
+      "html": "<button class=\"ds-btn-danger\">Delete</button>",
+      "css": ".ds-btn-danger { font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; padding: .45rem .75rem; border: 1px solid var(--line); background: transparent; color: var(--text); cursor: pointer; } .ds-btn-danger { border-color: var(--red-line); color: var(--red); } .ds-btn-danger:hover { border-color: var(--line-strong); } .ds-btn-danger:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "Familiar, repeated actions, with a tooltip.",
+      "html": "<button class=\"ds-icon-btn\" aria-label=\"Archive\" data-tip=\"Archive\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 4h18v5H3zM5 9v11h14V9M10 13h4\"/></svg></button>",
+      "css": ".ds-icon-btn { position: relative; display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 1px solid var(--line); background: transparent; color: var(--text); cursor: pointer; } .ds-icon-btn svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; } .ds-icon-btn:hover { border-color: var(--line-strong); } .ds-icon-btn:hover::after, .ds-icon-btn:focus-visible::after { content: attr(data-tip); position: absolute; top: calc(100% + .4rem); left: 0; padding: .35rem .6rem; background: var(--panel-strong); border: 1px solid var(--line); font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: .75rem; white-space: nowrap; } .ds-icon-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Text input.",
+      "html": "<input class=\"ds-input\" type=\"search\" aria-label=\"Search contacts\" placeholder=\"Search names, companies, emails…\">",
+      "css": ".ds-input { font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 1rem; width: 100%; box-sizing: border-box; padding: .7rem .85rem; background: var(--field); border: 1px solid var(--field-line); border-radius: 0; color: var(--text); } .ds-input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sidebar links with the open-review count.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a class=\"ds-nav-link ds-active\" href=\"#\">Contacts</a><a class=\"ds-nav-link\" href=\"#\">Reviews <span class=\"ds-count\">4</span></a></nav>",
+      "css": ".ds-nav { display: grid; gap: .25rem; width: 190px; } .ds-nav-link { display: flex; justify-content: space-between; align-items: center; padding: .75rem .9rem; border: 1px solid transparent; font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: .83rem; letter-spacing: .18em; text-transform: uppercase; text-decoration: none; color: var(--muted); } .ds-nav-link.ds-active, .ds-nav-link:hover { background: var(--panel); border-color: var(--line); color: var(--text); } .ds-count { background: var(--red); color: var(--on-accent); font-size: .68rem; letter-spacing: 0; padding: .1rem .45rem; border-radius: 999px; } .ds-nav-link:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }"
+    },
+    {
+      "name": "Source Chip",
+      "kind": "chip",
+      "refersTo": "source-chip",
+      "description": "Beside a value: opens where it came from.",
+      "html": "<button class=\"ds-source\">Outlook</button>",
+      "css": ".ds-source { --source: var(--source-microsoft); font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; padding: .15rem .45rem; cursor: pointer; color: var(--source); border: 1px solid color-mix(in srgb, var(--source) 50%, transparent); background: color-mix(in srgb, var(--source) 9%, transparent); } .ds-source:hover { border-color: var(--line-strong); } .ds-source:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat content box.",
+      "html": "<section class=\"ds-panel\"><h2>Upcoming</h2><strong>Nothing in the next two weeks</strong><p>Birthdays show here two weeks ahead.</p></section>",
+      "css": ".ds-panel { padding: 1.25rem; background: var(--panel); border: 1px solid var(--line); color: var(--text); font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; } .ds-panel h2 { margin: 0 0 .75rem; font: 700 1.25rem \"Barlow Condensed\", \"Arial Narrow\", Arial, sans-serif; letter-spacing: .02em; text-transform: uppercase; } .ds-panel p { margin: .35rem 0 0; font-family: \"Source Serif 4\", Georgia, serif; line-height: 1.65; color: var(--muted); }"
+    },
+    {
+      "name": "Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "Outlined message with a status word.",
+      "html": "<div class=\"ds-toast\" role=\"status\"><span><b>Done</b> Rowan Ashby restored</span></div>",
+      "css": ".ds-toast { padding: .8rem 1rem; background: var(--panel-strong); border: 1px solid var(--green-line); box-shadow: var(--shadow); color: var(--text); font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; } .ds-toast b { color: var(--green); margin-right: .4rem; }"
+    },
+    {
+      "name": "Three Threads",
+      "kind": "custom",
+      "description": "The mark above every page title.",
+      "html": "<div class=\"ds-threads\"></div>",
+      "css": ".ds-threads { width: 84px; height: 17px; background: linear-gradient(to bottom, var(--red) 0 3px, transparent 3px 7px, var(--green) 7px 10px, transparent 10px 14px, var(--blue) 14px 17px); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "PageTek, Put to Work",
+    "overview": "Weaver wears the design language of its parent brand, [PageTek](https://pagetek.dev): heavy condensed capitals, serif prose, widely spaced labels, square corners, hairline rules, and three threads of red, green and blue. PageTek uses that language to make a statement. Weaver uses it to run a tool, so the volume drops: headings are smaller, motion only explains what a change did, and color appears only when it means something.\n\nThe result is direct and exact. Structure comes from thin lines and alignment, never from decoration. Where something came from is told in small, colored source labels, kept to the places where it decides something: reviews, conflicts, sync and a contact's Sources panel. The console has a dark theme (the default) and a light one with equal standing; it follows the system unless the owner pins one.\n\nIt rejects four looks by name: the sales CRM, the generic SaaS dashboard, the social network and the bare admin panel.",
+    "keyCharacteristics": [
+      "Square, outlined and flat.",
+      "Three typefaces, each with one job: condensed for headings, Helvetica for data and controls, serif for explanation.",
+      "Neutral surfaces; color reserved for state, links and sources.",
+      "Icons for familiar actions, words for consequences.",
+      "Two themes, both held to WCAG AA by a test."
+    ],
+    "rules": [
+      {
+        "name": "The Signal Rule",
+        "body": "Red, green, blue and yellow always report something: a state, a link, a source. If removing the color loses no information, remove it. The three-thread mark is the only decoration allowed to use them.",
+        "section": "colors"
+      },
+      {
+        "name": "The Token Rule",
+        "body": "No literal colors below the theme blocks in `frontend/src/styles.css`. Add a token to all three theme blocks instead. `theme.test.ts` fails otherwise.",
+        "section": "colors"
+      },
+      {
+        "name": "The Source Lock Rule",
+        "body": "Source colors identify sources and nothing else. Never use them for tags, charts or categories.",
+        "section": "colors"
+      },
+      {
+        "name": "The Say It Once Rule",
+        "body": "No sentence under a page title, and no paragraph that describes a panel. If a label, a button or the layout can say it, let it. What's left is either a fact about this record (it stays, in one line) or an explanation (it goes behind a ? in two or three short sentences). Requirements and warnings that block the next step always stay visible.",
+        "section": "typography"
+      },
+      {
+        "name": "The Three Voices Rule",
+        "body": "Condensed names the place, Helvetica states the fact, serif explains it. Never set a button in the condensed face or a contact's value in the serif.",
+        "section": "typography"
+      },
+      {
+        "name": "The Quiet Capitals Rule",
+        "body": "Tracked capitals are a PageTek signature and stay, but only for short labels of one to three words. Sentences, names, tags and anything the owner typed keep their own case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Panel Rule",
+        "body": "If it scrolls with the page, it has no shadow. If it covers the page, it has one.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Explain or Cut Rule",
+        "body": "Every movement says where something came from, where it went or that it saved. If removing it loses nothing, remove it. Only opacity, transform and color ever animate, and all of it is off under `prefers-reduced-motion`.",
+        "section": "motion"
+      },
+      {
+        "name": "The Icon First Rule",
+        "body": "Icons are for actions; places to go are named, as plain links with the current one underlined (All contacts, Birthdays, Archived). If an action is familiar and repeated, use an icon button and drop the visible label. Keep words when the action is specific to Weaver (Mark as shared, This is me), when the choice has consequences the icon can't express (Merge, Turn on, Revoke, Restore), when it is the next step someone new has to find (Reconnect, Add a connection), when it is a page's one way to add something (New contact, New entry), and on the confirming button of any form or dialog. Never show an icon beside a label that says the same thing.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** use an icon button with a tooltip for familiar, repeated actions, and save words for consequences.",
+      "**Do** name the source where it helps someone decide, and leave it out where they're only reading.",
+      "**Do** keep corners square. Only avatars, status dots, the nav count, graph nodes and the graph's frame are rounded.",
+      "**Do** separate content with one-pixel hairlines and space.",
+      "**Do** check every new color in both themes at 4.5:1.",
+      "**Do** pair every status color with a word.",
+      "**Do** offer the next step in an empty state, as a button where there is one."
+    ],
+    "donts": [
+      "**Don't** describe a page under its title, or explain a control that a better label would.",
+      "**Don't** look like a sales CRM: no pipelines, lead scores or upsell banners.",
+      "**Don't** look like a generic SaaS dashboard: no rounded cards, purple gradients, soft shadows or icon tiles.",
+      "**Don't** look like a social network: no feeds, big avatars, engagement counts or nudges.",
+      "**Don't** look like a bare admin panel: no unstyled Bootstrap or Django-admin tables.",
+      "**Don't** put a colored stripe on one edge of a toast, panel, row or notice.",
+      "**Don't** put a shadow on anything that scrolls with the page.",
+      "**Don't** line up more than two text buttons in tracked capitals. Turn the familiar ones into icons.",
+      "**Don't** animate for decoration, on page load, or to celebrate. PageTek's scroll reveals, film grain and stamped headings stay on PageTek.",
+      "**Don't** use a literal color outside the theme blocks."
+    ]
+  }
+}

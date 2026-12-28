@@ -1,0 +1,124 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  frontend:
+    name: Frontend (test + build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      # The API types are generated from frontend/openapi.json (which tests/test_openapi.py keeps
+      # equal to the app); regenerating must change nothing.
+      - name: Generated API types are current
+        run: npm run gen:api && git diff --exit-code -- src/lib/api-schema.d.ts
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frontend-dist
+          path: frontend/dist
+          retention-days: 3
+
+  backend:
+    name: Backend (${{ matrix.database }})
+    runs-on: ubuntu-latest
+    needs: frontend
+    strategy:
+      fail-fast: false
+      matrix:
+        database: [sqlite, postgres]
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: weaver
+          POSTGRES_PASSWORD: weaver
+          POSTGRES_DB: weaver_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U weaver -d weaver_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      # Empty for the sqlite leg, so the suite uses its throwaway SQLite file.
+      WEAVER_TEST_DATABASE_URL: ${{ matrix.database == 'postgres' && 'postgresql+psycopg://weaver:weaver@localhost:5432/weaver_test' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      # The console test serves the real build, so fetch it from the frontend job.
+      - uses: actions/download-artifact@v4
+        with:
+          name: frontend-dist
+          path: frontend/dist
+      - run: uv run pytest
+
+  browser:
+    name: Console in Chromium (Playwright)
+    runs-on: ubuntu-latest
+    needs: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - uses: actions/download-artifact@v4
+        with:
+          name: frontend-dist
+          path: frontend/dist
+      - run: uv run playwright install --with-deps chromium
+      - run: uv run pytest -m browser
+
+  image:
+    name: Docker image (build + smoke test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: docker build -t weaver:ci .
+      - name: Run with Postgres
+        run: |
+          docker network create weaver-ci
+          docker run -d --name db --network weaver-ci -e POSTGRES_DB=weaver -e POSTGRES_USER=weaver -e POSTGRES_PASSWORD=ci-db-password postgres:16
+          docker run -d --name weaver --network weaver-ci -p 8000:8000 \
+            -e WEAVER_DATABASE_URL=postgresql+psycopg://weaver:ci-db-password@db:5432/weaver \
+            -e WEAVER_ADMIN_PASSWORD=ci-admin-password-123456 -e WEAVER_SECRET_KEY=ci-secret-key-0123456789abcdefghijklmn \
+            -e WEAVER_BASE_URL=http://localhost:8000 weaver:ci
+          for i in $(seq 1 60); do curl -fsS localhost:8000/health && break; sleep 2; done
+      - name: Smoke test
+        run: |
+          curl -fsS localhost:8000/health
+          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:8000/contacts)" = 401
+          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:8000/console)" = 200
+          curl -fsS -c jar -H 'Content-Type: application/json' -d '{"username":"admin","password":"ci-admin-password-123456"}' localhost:8000/auth/login > /dev/null
+          docker exec weaver python -m app.db current | grep -q '^0'
+          test "$(docker exec weaver id -u)" = 10001
+      - name: Logs
+        if: always()
+        run: docker logs weaver 2>&1 | tail -50

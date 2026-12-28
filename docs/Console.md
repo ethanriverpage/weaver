@@ -1,0 +1,16 @@
+# The Console
+
+Everything is in the console at `/console`. It follows your system's light or dark setting; the theme menu under your name pins one.
+
+| Screen | |
+|---|---|
+| Overview | Counts, the next two weeks of birthdays and other dates, what's waiting for you, and recent sync runs |
+| Contacts | Search every field; a contact shows every value with its source (click the chip), its photos as imported and as sent to Exchange, its **History** (every change, who or what made it, and *Restore this version*), each source's payloads, merges and the raw field ledger, and a **timeline** of interactions and notes (with merges, source updates and resolved conflicts on request). **Log interaction** records a call, meeting or activity with one or more people; **Add note** writes a journal entry. Edit any section in place (names, work, past jobs, emails, phones, addresses, websites, dates with or without a year, related people, how you met, food preferences, gender, custom fields with suggestions from the keys you already use, notes, tags); tick **This is a company** under Company for a business, so it goes by its company name (Apple's company flag, kept in sync with iCloud and your devices); **Ended this job** moves the current job into past jobs; the **Relationships** panel links each related name to the contact it means (one click when Weaver recognizes the name), adds a relationship with a contact picker, and lists who links to this contact; a contact marked deceased says so and shows a "deceased" badge in the list; add a contact with **New contact**; **Delete** hides one everywhere; **Recently deleted** lists them, says who or what deleted each, and restores them; **Birthdays** lists the next twelve months by month; sort by **Last contacted** to see who you've been in touch with; **Columns** chooses what the list shows (company and tags to start with), remembered in that browser |
+| Reminders | Open reminders (one-click **Done**, **Snooze** for an hour, until tomorrow or for a week), new ones with repeats, completed ones, and who you're overdue to be in touch with. The Overview's **Due** panel shows what's due today, overdue contacts and today's birthdays; each contact page has its reminders and a **Keep in touch** cadence |
+| Network | Contacts joined by linked relationships and by interactions you logged together: filter by tag, turn shared interactions off, find a person, drag and zoom, click someone to open them |
+| Journal | Dated notes about anyone or no one: search them (text and names), filter by person, by "no one in particular" or by date, write, edit and delete entries |
+| Reviews | Only what needs you: conflicts (pick a source's value or type your own), possible duplicates side by side (merge, "not the same person", undo), and syncs stopped because they'd change too much at once |
+| Import | Drop a `.vcf` or `.csv` and get a per-card report |
+| Sync | Connections: turn on (with a preview), pause, sync now, edit. The activity list says what each sync added, updated and deleted, and undoes it |
+| Integrations | Connect iCloud, Microsoft 365, Google, other CardDAV servers and calendars |
+| Access | Device (CardDAV) passwords, tag-filtered address books, API tokens, calendar feeds, webhooks, reminder notifications, backups and exports, and sign-in activity |

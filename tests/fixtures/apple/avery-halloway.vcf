@@ -1,0 +1,69 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 18.2//EN
+N:Halloway;Avery;;Dr.;PhD
+FN:Avery Quinn Halloway
+NICKNAME:Aves
+X-PHONETIC-FIRST-NAME:AY-vuh-ree
+X-PHONETIC-MIDDLE-NAME:KWIN
+X-PHONETIC-LAST-NAME:HAL-oh-way
+ORG:Lantern & Finch Cartography;Survey Division
+TITLE:Principal Cartographer
+item1.EMAIL;type=INTERNET;type=pref:avery@lanternfinch.example
+item1.X-ABLabel:Field Office
+EMAIL;type=INTERNET;type=HOME:avery.halloway@mail.example
+item2.EMAIL;type=INTERNET:aves@inbox.example
+item2.X-ABLabel:Old School
+TEL;type=CELL;type=VOICE;type=pref:+1 (404) 555-0142
+TEL;type=WORK;type=VOICE:+1 (404) 555-0199
+item3.TEL:+44 20 7946 0018
+item3.X-ABLabel:London Desk
+item4.ADR;type=HOME;type=pref:;;12 Juniper Row\nApt 3;Decatur;GA;30030;Unit
+ ed States
+item4.X-ABADR:us
+item5.ADR;type=WORK:;Suite 400;200 Meridian Plaza;Atlanta;GA;30303;United S
+ tates
+item5.X-ABADR:us
+item6.ADR:;;4 Wharf Lane;London;;E1W 1AA;United Kingdom
+item6.X-ABADR:gb
+item6.X-ABLabel:Studio
+item7.URL;type=pref:https://lanternfinch.example/avery
+item7.X-ABLabel:_$!<HomePage>!$_
+item8.X-ABRELATEDNAMES:Quinn
+item8.X-ABLabel:middle
+item9.X-ABRELATEDNAMES;type=pref:Morgan Halloway
+item9.X-ABLabel:_$!<Spouse>!$_
+item10.X-ABRELATEDNAMES:Rowan Ellis
+item10.X-ABLabel:Field Partner
+BDAY;X-APPLE-OMIT-YEAR=1604:1604-11-02
+item11.X-ABDATE;type=pref:2014-06-21
+item11.X-ABLabel:_$!<Anniversary>!$_
+X-ABALTERNATEBIRTHDAY;CALSCALE=chinese:;1990;10;12;;;
+X-SOCIALPROFILE;type=linkedin;x-user=averyhalloway:https://www.linkedin.exa
+ mple/in/averyhalloway
+X-SOCIALPROFILE;type=mastodon;x-user=@aves@maps.example:https://maps.exampl
+ e/@aves
+IMPP;X-SERVICE-TYPE=Skype;type=HOME:skype:avery.halloway.example
+X-ADDRESSING-GRAMMAR:{"pronouns":{"subject":"they","object":"them","possess
+ ive":"their"}}
+NOTE:Met at the 2019 mapping symposium.\nPrefers Signal over SMS\, never ca
+ ll before 10am.
+CATEGORIES:Friends,Work
+X-ACTIVITY-ALERT:type=call\,snd=system:default
+X-ABUID:6F1A2B3C-4D5E-4F60-8A7B-9C0D1E2F3A4B:ABPerson
+UID:6f1a2b3c-4d5e-4f60-8a7b-9c0d1e2f3a4b
+REV:2026-11-30T18:22:41Z
+PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYH
+ BwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2w
+ BDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgo
+ KCgoKCgoKCgoKCj/wAARCAAQABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAw
+ QFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0Kx
+ wRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3
+ R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW
+ 19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQ
+ oL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAV
+ YnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eH
+ l6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna
+ 4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDlv+Qv/wBhP/0p/wDtn/of+99/MorT/w
+ CQv/2E/wD0p/8Atn/of+99/wCp/wB3/wAH/pP/ANr/AOk/4fh8D+J6/n/wfz9d/wD/2Q==
+END:VCARD

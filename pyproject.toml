@@ -1,0 +1,80 @@
+[project]
+name = "weaver"
+version = "0.4.0"
+description = "Weaver: canonical contact store and sync hub for Apple, Microsoft 365 and Google contacts"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ethan River Page" }]
+keywords = ["carddav", "contacts", "crm", "google-contacts", "icloud", "microsoft-graph", "self-hosted", "vcard"]
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "pydantic>=2.7",
+  "sqlalchemy>=2.0",
+  "pillow>=10.4",
+  "alembic>=1.14",
+  "psycopg[binary]>=3.2",
+  "phonenumbers>=8.13",
+  "argon2-cffi>=23.1",
+  "cryptography>=43",
+  "python-multipart>=0.0.18",
+  "defusedxml>=0.7",
+  "prometheus-client>=0.20",
+  "httpx>=0.27",
+  "tzdata>=2026.6",
+  "python-dateutil>=2.9",
+  "icalendar>=7.3.3",
+  "recurring-ical-events>=3.10.3",
+]
+
+[project.urls]
+Repository = "https://github.com/ethanriverpage/weaver"
+Documentation = "https://github.com/ethanriverpage/weaver/blob/main/docs/Home.md"
+Issues = "https://github.com/ethanriverpage/weaver/issues"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.8",
+  "hypothesis>=6.100",
+  "vdirsyncer>=0.19",
+  "respx>=0.23.1",
+  "playwright>=1.48",
+  "icalendar>=7.3.3",
+  "radicale>=3.9.3",
+]
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.setuptools.package-data]
+app = ["py.typed"]
+
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+  "browser: drives the built console in a real browser (Playwright); opt in with -m browser",
+  "integration: talks to a real external service; opt in with -m integration",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+extend-exclude = ["frontend"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = [
+  "E501",  # long lines exist throughout; the formatter will handle them in a later milestone
+  "B008",  # FastAPI's Query()/Depends() defaults are idiomatic
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "tests"]

@@ -1,0 +1,2 @@
+# vCard and CSV fixtures keep their exact bytes (CRLF line endings, folding).
+tests/fixtures/** -text

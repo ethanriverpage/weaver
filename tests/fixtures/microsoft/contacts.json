@@ -1,0 +1,102 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users('me')/contacts",
+  "value": [
+    {
+      "@odata.etag": "W/\"EQAAABYAAAAvZmn1\"",
+      "id": "AAMkAGVmMDEzMTM4LTZmYWUtNDdkNC1hMDZiLTU1OGY5OTZhYmY4OABGAAAAAAAiQ8W967B7TKBjgx9rVEURBwAiIsqMbYjsT5e-T7KzowPTAAAAAAEOAAAiIsqMbYjsT5e-T7KzowPTAAABWy2-AAA=",
+      "changeKey": "EQAAABYAAAAiIsqMbYjsT5e+T7KzowPTAAABV9o+",
+      "parentFolderId": "AAMkAGVmMDEzMTM4LTZmYWUtNDdkNC1hMDZiLTU1OGY5OTZhYmY4OAAuAAAAAAAiQ8W967B7TKBjgx9rVEURAQAiIsqMbYjsT5e-T7KzowPTAAAAAAEOAAA=",
+      "createdDateTime": "2026-03-02T15:04:11Z",
+      "lastModifiedDateTime": "2026-11-28T09:12:44Z",
+      "categories": [
+        "Work"
+      ],
+      "displayName": "Avery Halloway",
+      "givenName": "Avery",
+      "middleName": "Q.",
+      "surname": "Halloway",
+      "title": "Dr.",
+      "generation": "PhD",
+      "nickName": "Aves",
+      "initials": "A.Q.H.",
+      "yomiGivenName": "AY-vuh-ree",
+      "yomiSurname": "HAL-oh-way",
+      "yomiCompanyName": null,
+      "companyName": "Lantern & Finch Cartography",
+      "department": "Survey",
+      "jobTitle": "Principal Cartographer",
+      "officeLocation": "Atlanta HQ",
+      "manager": "Jordan Pike",
+      "assistantName": "Sam Ortiz",
+      "profession": "Cartographer",
+      "emailAddresses": [
+        {
+          "name": "Avery Halloway",
+          "address": "avery@lanternfinch.example"
+        },
+        {
+          "name": "Avery (home)",
+          "address": "avery.halloway@mail.example"
+        }
+      ],
+      "imAddresses": [
+        "sip:avery@lanternfinch.example"
+      ],
+      "businessHomePage": "https://lanternfinch.example/avery",
+      "businessPhones": [
+        "+1 404 555 0199"
+      ],
+      "homePhones": [
+        "+1 404 555 0110"
+      ],
+      "mobilePhone": "+1 404 555 0142",
+      "homeAddress": {
+        "street": "12 Juniper Row, Apt 3",
+        "city": "Decatur",
+        "state": "GA",
+        "countryOrRegion": "United States",
+        "postalCode": "30030"
+      },
+      "businessAddress": {
+        "street": "200 Meridian Plaza, Suite 400",
+        "city": "Atlanta",
+        "state": "GA",
+        "countryOrRegion": "United States",
+        "postalCode": "30303"
+      },
+      "otherAddress": {},
+      "birthday": "1990-11-02T11:59:00Z",
+      "spouseName": "Morgan Halloway",
+      "children": [
+        "Juniper",
+        "Wren"
+      ],
+      "personalNotes": "Prefers Signal over SMS.",
+      "fileAs": "Halloway, Avery"
+    },
+    {
+      "@odata.etag": "W/\"EQAAABYAAAAvZmn2\"",
+      "id": "AAMkAGVmMDEzMTM4LTZmYWUtNDdkNC1hMDZiLTU1OGY5OTZhYmY4OABGAAAAAAAiQ8W967B7TKBjgx9rVEURBwAiIsqMbYjsT5e-T7KzowPTAAAAAAEOAAAiIsqMbYjsT5e-T7KzowPTAAABWy2_AAA=",
+      "changeKey": "EQAAABYAAAAiIsqMbYjsT5e+T7KzowPTAAABV9o/",
+      "displayName": "Rowan Ellis",
+      "givenName": "Rowan",
+      "surname": "Ellis",
+      "companyName": "Lantern & Finch Cartography",
+      "jobTitle": "Field Surveyor",
+      "emailAddresses": [
+        {
+          "name": "Rowan Ellis",
+          "address": "rowan@lanternfinch.example"
+        }
+      ],
+      "businessPhones": [
+        "+1 404 555 0177"
+      ],
+      "homePhones": [],
+      "mobilePhone": null,
+      "categories": [],
+      "children": [],
+      "imAddresses": []
+    }
+  ]
+}

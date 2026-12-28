@@ -1,0 +1,9 @@
+# Interactions and the Journal
+
+Weaver-only: none of this syncs to devices, Outlook or Google.
+
+- **Interactions.** `POST /contacts/{id}/interactions` logs a `call`, `email`, `meeting`, `message`, `activity` or `other`, with a `title` and/or `summary`, optional `location` and `ends_at`, and `contact_ids` for everyone else involved (a group activity is one interaction linked to each person). `POST /interactions` does the same from a list of `contact_ids`. `GET /interactions?contact_id=&since=&until=&kind=` lists them newest first; `PATCH` and `DELETE /interactions/{id}` change or remove one (`contact_ids` in a PATCH replaces the people).
+- **Journal.** `POST /journal` adds a dated Markdown entry about some people, or none (`contact_ids: []`). `GET /journal?contact_id=&general=true&q=&since=&until=` lists entries newest first with a `total`; `q` matches the text and the names of the people it's about. `PATCH` and `DELETE /journal/{id}`. An agent's `add_note` writes a journal entry.
+- **Timeline.** `GET /contacts/{id}/timeline` is everything that happened with or to a contact, newest first: interactions, journal entries, merges, new versions from a source and resolved conflicts. Page with `limit` and the `next_cursor` it returns.
+- **Search and "last contacted".** A search lists people whose own name matches first, and once you've marked the contact that is you, related people who are you don't count as a match (your name would otherwise find everyone who names you). Contact search also matches the text of a contact's interactions and journal entries ("kitchen remodel"). Each contact has `last_interaction_at`; `GET /contacts?sort=last_interaction` lists the most recently contacted first.
+- **Merges carry them.** A merged contact's interactions and entries move to the contact it was merged into, and unmerging gives each contact its own back.

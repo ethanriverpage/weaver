@@ -1,0 +1,51 @@
+name: Sync Documentation to Wiki
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/wiki-sync.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-wiki:
+    # Forks have their own wiki, or none.
+    if: github.repository == 'ethanriverpage/weaver'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # GitHub creates the wiki's repository when its first page is saved by hand.
+      - name: Checkout wiki
+        id: wiki
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository }}.wiki
+          path: wiki
+
+      - name: Explain a missing wiki
+        if: steps.wiki.outcome == 'failure'
+        run: echo "::warning::The wiki couldn't be checked out. Enable it and save a first page, then run this workflow again."
+
+      - name: Copy pages
+        if: steps.wiki.outcome == 'success'
+        run: |
+          # docs/README.md is only for browsing the repository. Wiki links have no .md.
+          for page in docs/*.md; do
+            [ "$page" = docs/README.md ] && continue
+            sed -E 's/\]\(([A-Za-z_-]+)\.md(#[^)]*)?\)/](\1\2)/g' "$page" > "wiki/$(basename "$page")"
+          done
+
+      - name: Commit and push
+        if: steps.wiki.outcome == 'success'
+        working-directory: wiki
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --staged --quiet || { git commit -m "Sync wiki from docs/"; git push; }
