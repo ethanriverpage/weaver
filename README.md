@@ -15,23 +15,6 @@
 
 </div>
 
----
-
-## Table of Contents
-
-- [What is Weaver?](#what-is-weaver)
-- [Key Features](#key-features)
-- [Important Disclaimers](#important-disclaimers)
-- [Supported Sources and Devices](#supported-sources-and-devices)
-- [Design Philosophy](#design-philosophy)
-- [Quick Start](#quick-start)
-- [Documentation](#documentation)
-- [Troubleshooting](#troubleshooting)
-- [Contributing](#contributing)
-- [License](#license)
-
----
-
 ## What is Weaver?
 
 Weaver is a self-hosted contact hub.
@@ -39,6 +22,11 @@ Weaver is a self-hosted contact hub.
 It pulls your contacts from iCloud, Microsoft 365, Google, other CardDAV servers and exported files into one copy, without losing the details each source keeps. It serves that copy back to your phone, to the address books it came from, and to AI agents through a small API.
 
 It also remembers what an address book can't: when you last talked, what about, who knows whom, and who you meant to call.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/overview-dark.png">
+  <img src="docs/images/overview-light.png" alt="The Weaver console: reminders due, upcoming birthdays, reviews waiting and recent sync activity">
+</picture>
 
 ## Key Features
 
@@ -105,26 +93,40 @@ It also remembers what an address book can't: when you last talked, what about, 
 </tr>
 </table>
 
----
+<table>
+<tr>
+<td width="50%">
 
-## IMPORTANT DISCLAIMERS
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/reviews-dark.png">
+  <img src="docs/images/reviews-light.png" alt="Two possible duplicates compared side by side before merging">
+</picture>
+
+**Compare duplicates before you merge**
+
+</td>
+<td width="50%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/network-dark.png">
+  <img src="docs/images/network-light.png" alt="A graph of people linked by relationships and shared meetings">
+</picture>
+
+**See who knows whom**
+
+</td>
+</tr>
+</table>
+
+<sub>The people in these screenshots are made up.</sub>
+
+## Before You Connect an Account
 
 > [!CAUTION]
-> **Backup and Data Loss**
->
-> Once you turn a connection on, Weaver changes and deletes contacts in that account. It previews the first sync and keeps a history, but **I am not responsible for any data loss**. Export your contacts from every account before you connect it.
+> Once you turn a connection on, Weaver changes and deletes contacts in that account. It previews the first sync and keeps a history, but **I am not responsible for any data loss**. Export your contacts from every account first, and read [Common Gotchas](../../wiki/Common-Gotchas).
 
 > [!WARNING]
-> **AI-Generated Code**
->
-> This codebase was created with the assistance of AI. It is **strongly recommended** that you review and test it before trusting it with data you can't replace.
-
-> [!IMPORTANT]
-> **Read the Documentation**
->
-> Weaver makes specific decisions about merging, deleting and conflicts. Read [Common Gotchas](../../wiki/Common-Gotchas) before you connect real accounts.
-
----
+> This codebase was created with the assistance of AI. Review and test it before trusting it with data you can't replace.
 
 ## Supported Sources and Devices
 
@@ -138,19 +140,6 @@ It also remembers what an address book can't: when you last talked, what about, 
 | **Devices** | iPhone, iPad, Mac, DAVx5, Thunderbird | Two-way, read-only by default | [CardDAV Devices](../../wiki/CardDAV-Devices) |
 | **Files** | vCard 2.1–4.0 and Google CSV | Import and export | [Importing and Exporting](../../wiki/Importing-and-Exporting) |
 | **Calendars** | Any ICS address, as interactions | Import | [Calendars](../../wiki/Calendars) |
-
-## Design Philosophy
-
-- **Raw Data First**: Nothing a source sends is thrown away, even fields Weaver doesn't understand
-
-- **Interrupt Only for Decisions**: What can sync by itself does. What reaches you is a real choice, with the facts to make it
-
-- **Everything Can Be Undone**: Merges, syncs, edits and deletions are all in the history
-
-- **Private Notes Stay Private**: Interactions, journal entries and reminders never leave Weaver for another address book
-
-> [!NOTE]
-> For the reasoning behind these, see [Design Decisions](../../wiki/Design-Decisions).
 
 ## Quick Start
 
@@ -170,89 +159,14 @@ Put it behind your reverse proxy ([examples](../../wiki/Deployment#2-reverse-pro
 
 ## Documentation
 
-<details open>
-<summary><b>Getting Started</b></summary>
+Everything is in the **[wiki](../../wiki)**. Good places to start:
 
-<br>
-
-- **[Getting Started](../../wiki/Getting-Started)** - Installation and first steps
-- **[Common Gotchas](../../wiki/Common-Gotchas)** - Behaviors to know before connecting real accounts
-- **[Deployment](../../wiki/Deployment)** - Reverse proxy, backups, upgrades and monitoring
-
-</details>
-
-<details>
-<summary><b>Connecting Your Contacts</b></summary>
-
-<br>
-
-- **[iCloud Sync](../../wiki/iCloud-Sync)** - iCloud contacts
-- **[Microsoft Sync](../../wiki/Microsoft-Sync)** - Outlook and Exchange mailboxes
-- **[Google Sync](../../wiki/Google-Sync)** - Google Contacts
-- **[CardDAV Servers](../../wiki/CardDAV-Servers)** - Nextcloud, Fastmail, Radicale and others
-- **[CardDAV Devices](../../wiki/CardDAV-Devices)** - Phones, computers and mail apps
-- **[Importing and Exporting](../../wiki/Importing-and-Exporting)** - Files and the full export
-
-</details>
-
-<details>
-<summary><b>Using Weaver</b></summary>
-
-<br>
-
+- **[Getting Started](../../wiki/Getting-Started)** - Installation, first steps and [troubleshooting](../../wiki/Getting-Started#troubleshooting)
 - **[The Console](../../wiki/Console)** - What each screen does
-- **[Contacts](../../wiki/Contacts)** - Editing, history, profile fields and the archive
-- **[Merging and Reviews](../../wiki/Merging-and-Reviews)** - Duplicates, conflicts and undo
-- **[Relationships](../../wiki/Relationships)** - Linked relationships and the network graph
-- **[Interactions and the Journal](../../wiki/Interactions-and-Journal)** - Calls, meetings and notes
-- **[Reminders](../../wiki/Reminders)** - Reminders, keep in touch and notifications
-- **[Calendars and Dates](../../wiki/Calendars)** - Meetings, birthdays and calendar feeds
-
-</details>
-
-<details>
-<summary><b>Integrating and Running</b></summary>
-
-<br>
-
-- **[Agent API](../../wiki/Agent-API)** - The API for assistants and scripts
-- **[Webhooks](../../wiki/Webhooks)** - Events for your own services
+- **[Deployment](../../wiki/Deployment)** - Reverse proxy, backups and upgrades
 - **[Configuration](../../wiki/Configuration)** - Every environment variable
-- **[Access and Security](../../wiki/Access-and-Security)** - Passwords, tokens and lockouts
-- **[Single Sign-On](../../wiki/Single-Sign-On)** - OIDC providers
-
-</details>
-
-<details>
-<summary><b>Reference</b></summary>
-
-<br>
-
-- **[FAQ](../../wiki/FAQ)** - Frequently asked questions
-- **[Design Decisions](../../wiki/Design-Decisions)** - Why Weaver works the way it does
-- **[Architecture](../../wiki/Architecture)** - How it's built
-- **[Contact Formats](../../wiki/Contact-Formats)** - Apple, Google and Exchange formats
-
-</details>
-
-## Troubleshooting
-
-<details>
-<summary><b>Common Issues & Solutions</b></summary>
-
-<br>
-
-| Issue | Solution |
-|-------|----------|
-| Weaver stops with `Refusing to start` | The message names the setting to fix in `.env`, usually a short password or key |
-| The iPhone says "Unable to verify account" | Check HTTPS and that your proxy passes `/.well-known/carddav` ([details](../../wiki/CardDAV-Devices#troubleshooting)) |
-| Contacts show twice on the phone | Turn Contacts on for iCloud or for Weaver, not both |
-| Google disconnects every week | Publish your OAuth app ([details](../../wiki/Google-Sync)) |
-| A connection paused itself | It would have changed too much at once; open its review to allow it |
-
-For more help, see the **[Getting Started Guide](../../wiki/Getting-Started#troubleshooting)**.
-
-</details>
+- **[Agent API](../../wiki/Agent-API)** - For assistants and scripts
+- **[FAQ](../../wiki/FAQ)** and **[Design Decisions](../../wiki/Design-Decisions)** - Why Weaver works the way it does
 
 ## Contributing
 
